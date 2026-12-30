@@ -61,7 +61,7 @@ export default function () {
   apiLatency.add(response.timings.duration);
   check(response, {
     'experiment accepted': r => r.status === 200,
-    'response contains p95': r => !!r.json('p95_ms'),
+    'response contains p95': r => r.status === 200 && typeof r.json('p95_ms') === 'number',
   });
   sleep(0.25);
 }

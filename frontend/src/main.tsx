@@ -4,6 +4,7 @@ import { BrowserRouter } from 'react-router-dom';
 import App from './App';
 import './app.css';
 import './recovery.css';
+import './experiment.css';
 
 createRoot(document.getElementById('root')!).render(
   <React.StrictMode>
